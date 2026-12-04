@@ -1,0 +1,32 @@
+[project]
+name = "ech2dcat"
+version = "0.1.0"
+description = "Map eCH-0271 metadata XML (ISO 19115-3, che profile) to DCAT-AP CH"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "lxml>=5",
+    "rdflib>=7",
+]
+
+[project.scripts]
+ech2dcat = "ech2dcat.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ech2dcat"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"mappings" = "ech2dcat/mappings"
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "mappings", "tests", "README.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

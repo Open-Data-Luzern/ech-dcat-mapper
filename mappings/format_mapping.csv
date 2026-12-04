@@ -1,0 +1,5 @@
+source_label,file_type_code,file_type_uri,url_extension,is_default
+ESRI Shapefile (.shp),SHP,http://publications.europa.eu/resource/authority/file-type/SHP,shp,false
+OGC GeoPackage (.gpkg),GPKG,http://publications.europa.eu/resource/authority/file-type/GPKG,gpkg,false
+ESRI Geodatabase (.gdb),GDB,http://publications.europa.eu/resource/authority/file-type/GDB,gdb,false
+Web page (HTML),HTML,http://publications.europa.eu/resource/authority/file-type/HTML,html,true

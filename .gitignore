@@ -1,0 +1,35 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Test and tool caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Pipeline output and logs
+output/
+/metadata/dcat/
+*.log
+
+# Local settings and secrets
+.env
+.env.*
+.vscode/
+.idea/
+.claude/settings.local.json
+
+# OS and Office temporary files
+.DS_Store
+Thumbs.db
+~$*
+
+# Project documents not under version control
+/docs/Claude-outputs
+*.xlsx

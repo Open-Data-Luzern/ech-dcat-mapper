@@ -1,0 +1,15 @@
+iso_code,eu_frequency_code,eu_frequency_uri
+asNeeded,AS_NEEDED,http://publications.europa.eu/resource/authority/frequency/AS_NEEDED
+biannually,ANNUAL_2,http://publications.europa.eu/resource/authority/frequency/ANNUAL_2
+continual,CONT,http://publications.europa.eu/resource/authority/frequency/CONT
+daily,DAILY,http://publications.europa.eu/resource/authority/frequency/DAILY
+weekly,WEEKLY,http://publications.europa.eu/resource/authority/frequency/WEEKLY
+fortnightly,BIWEEKLY,http://publications.europa.eu/resource/authority/frequency/BIWEEKLY
+semimonthly,MONTHLY_2,http://publications.europa.eu/resource/authority/frequency/MONTHLY_2
+monthly,MONTHLY,http://publications.europa.eu/resource/authority/frequency/MONTHLY
+quarterly,QUARTERLY,http://publications.europa.eu/resource/authority/frequency/QUARTERLY
+annually,ANNUAL,http://publications.europa.eu/resource/authority/frequency/ANNUAL
+biennially,BIENNIAL,http://publications.europa.eu/resource/authority/frequency/BIENNIAL
+irregular,IRREG,http://publications.europa.eu/resource/authority/frequency/IRREG
+notPlanned,NOT_PLANNED,http://publications.europa.eu/resource/authority/frequency/NOT_PLANNED
+unknown,UNKNOWN,http://publications.europa.eu/resource/authority/frequency/UNKNOWN
